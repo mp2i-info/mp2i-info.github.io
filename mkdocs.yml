@@ -132,7 +132,7 @@ nav:
       - A_sql/sdss/sdss.md
       - A_sql/sqlzoo/sqlzoo.md
       - Énigme à résoudre en SQL: https://mystery.knightlab.com
-  - Cours MPI: https://mpi-lamartin.github.io/mpi-info
+  - Cours MPI: https://mpi-informatique.github.io/cours
 plugins:
   - mkdocs-jupyter
   - search
